@@ -12,14 +12,20 @@ First, choose:
 ---
 
 ## 1) Executive summary (≈150 words)
-*Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
+Google operates one of the most efficient data centre fits in the world( 1.09 average PUE) and reduce its operational emission by 2% in 2025 through 12GW of new clean energy contracted and 78% fresh water replenishment. The rapid scaling of its ai infrastructure however led to a 25% increase supply chain emission.
+Recommended improvments
+ Expand granular , region level  location based (LB0 emission and water Usage Effectiveness (EWUE) disclosure alone side automated carbon aware workload scheduling across all region which directly reduce physical carbon grids intensity and peak day water stress then relying on annual market. 
 
 ---
 
-## 2) Case A — Data‑centre operator: <Operator name>
+## 2) Case A — Data‑centre operator: <Google >
 
 ### 2.1 What they report (energy, carbon by scope, water)
-*Bullet the most recent **quantitative** facts the operator discloses. Include any notes on Scope 1/2/3, renewable/clean‑power strategy, and **water** (e.g., WUE or water‑reduction initiatives). Each item should end with an inline citation link.*
+In 2025 google entered into further contracts for >12GW of new clean energy taking total contracted energy since 2010 to ~35GW over>240 contracts and achieved an average PUE of 1.09 for it global data centres- using 83% less wastage energy then the industry average ( Google 2026 Environmental report)
+Carbon and targets 
+Google seeks to achieve net zero emissions across both its own and supply chain activities by 2030 (achieving a 50% decrease (from a 2019 base year in total scope one, market based scope2, scope3 emission plus sequestering carbon and providing 24/7 carbon neutral energy on all grids where it operates). During 2025 Google reduce operational emission by 2% YOY. However its supply chain emission increase by 25% due to expansion of ai related facilities. Through implementing various decarbonisation initiatives google avoided over 58 million tonnes of CO2e( google operating sustainability google 2026 environmental report)  
+water
+During 2025 Google restore around 7.7 billion gallons or  ~78% of fresh water through its 165 water management initiatives across 97 different water sheet of the water taken from  fresh water source, 87% was source from areas identified as area having low to medium risk of water scarcity/ over, extraction.
 
 - Example: "Scope 2 (location‑based) trend in region X …" (source)
 - Example: "Water reporting / WUE (if published) …" (source)
